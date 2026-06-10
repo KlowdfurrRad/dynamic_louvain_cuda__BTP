@@ -1,0 +1,18 @@
+===== STATIC =====
+Static: Q=0.215364  communities=33347  passes=3  time=345 ms
+[batch 1] ND: Q=0.420627 comms=27641 time=485 ms
+[batch 1] DF: Q=0.420625 comms=27620 affected0=10573 time=478 ms
+[batch 1] DS: Q=0.421067 comms=27656 affected0=126607 time=466 ms
+[batch 2] ND: Q=0.428902 comms=21704 time=55 ms
+[batch 2] DF: Q=0.423542 comms=21720 affected0=11841 time=29 ms
+[batch 2] DS: Q=0.429146 comms=21721 affected0=133278 time=52 ms
+[batch 3] ND: Q=0.430453 comms=15573 time=35 ms
+[batch 3] DF: Q=0.425601 comms=15593 affected0=12225 time=32 ms
+[batch 3] DS: Q=0.430479 comms=15579 affected0=139305 time=48 ms
+[batch 4] ND: Q=0.430127 comms=9565 time=48 ms
+[batch 4] DF: Q=0.425767 comms=9594 affected0=12236 time=32 ms
+[batch 4] DS: Q=0.430744 comms=9587 affected0=145307 time=30 ms
+[batch 5] ND: Q=0.430385 comms=3362 time=44 ms
+[batch 5] DF: Q=0.425393 comms=3391 affected0=12659 time=33 ms
+[batch 5] DS: Q=0.430630 comms=3341 affected0=151334 time=34 ms
+DF communities written to C:/Users/LEGION/OneDrive/Documents/raadhes/iitm/Courses/sem7/UGRC/BTP/louvain/real_graphs/snap_temporal/outputs/df/sx-askubuntu_communities.txt
